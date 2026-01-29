@@ -1,0 +1,184 @@
+.container {
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f4f7f6;
+    border-radius: 10px;
+}
+
+.title {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* OJO: Si usas este borde azul para la sección de calculadora, 
+   puedes crear una clase extra o usar esta regla combinada */
+.card-blue-border {
+    border: 2px solid #3498db;
+}
+
+.label {
+    display: block;
+    font-size: 1rem;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.select {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    width: 100%;
+    max-width: 400px;
+}
+
+.mainClock {
+    margin-top: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.clockLabel {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #888;
+}
+
+.clockTime {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.calculatorRow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.calcGroup {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.miniLabel {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #7f8c8d;
+    margin-bottom: 5px;
+}
+
+.inputTime {
+    padding: 10px;
+    font-size: 1.1rem;
+    border-radius: 5px;
+    border: 1px solid #bdc3c7;
+    min-width: 120px;
+}
+
+.selectCompact {
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #bdc3c7;
+    max-width: 250px;
+}
+
+.resultBox {
+    background-color: #eaf2f8;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 5px solid #3498db;
+}
+
+.resultTime {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #2980b9;
+    margin-top: 5px;
+}
+
+.tableContainer {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.subtitle {
+    padding: 15px 20px;
+    margin: 0;
+    background-color: #2c3e50;
+    color: white;
+    font-size: 1.1rem;
+}
+
+.table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.headerRow {
+    background-color: #ecf0f1;
+    border-bottom: 2px solid #ddd;
+}
+
+.th {
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.row {
+    border-bottom: 1px solid #eee;
+}
+
+.activeRow {
+    background-color: #e8f6fd;
+    border-bottom: 1px solid #bde0f5;
+    font-weight: bold;
+}
+
+.td {
+    padding: 12px 15px;
+    font-size: 0.95rem;
+    color: #333;
+}
+
+.tdDate {
+    padding: 12px 15px;
+    font-size: 0.85rem;
+    color: #777;
+}
+
+.timeCell {
+    font-weight: bold;
+    font-family: monospace;
+    font-size: 1.1rem;
+}
+
+.badge {
+    background-color: #eee;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #555;
+}
